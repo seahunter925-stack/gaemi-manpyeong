@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개미만평 | AI 경제 시사만화 - 오늘의 경제 뉴스를 만평 한 컷으로</title>
+<meta name="description" content="코스피, 환율, 금리, AI·반도체까지. 개미 투자자의 눈으로 보는 오늘의 경제 뉴스를 매일 아침 시사만평 한 컷으로 전합니다.">
+<meta name="keywords" content="개미만평, 경제만평, 시사만평, 주식만화, 코스피, 개미투자자, 경제뉴스">
+<meta property="og:type" content="website">
+<meta property="og:title" content="개미만평 | AI 경제 시사만화">
+<meta property="og:description" content="오늘의 경제 뉴스, 만평 한 컷으로. 매일 아침 업데이트.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#14213d; --red:#c0171c; --cream:#fbf6ea; --ink:#222; --muted:#666; --line:#e6dfcf; --gold:#f2b134; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:'Noto Sans KR','Malgun Gothic',sans-serif; color:var(--ink); background:var(--cream); line-height:1.6; }
+  a { color:inherit; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+  header { position:sticky; top:0; z-index:20; background:rgba(251,246,234,.95); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
+  .nav { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:900; font-size:20px; color:var(--navy); }
+  .brand img { width:40px; height:40px; border-radius:50%; border:2px solid var(--navy); }
+  .brand small { font-weight:700; font-size:12px; color:var(--red); display:block; line-height:1; }
+  nav.menu a { text-decoration:none; font-weight:700; font-size:14px; margin-left:18px; color:var(--navy); }
+  nav.menu a.cta { background:var(--red); color:#fff; padding:8px 14px; border-radius:999px; }
+  @media (max-width:760px){ nav.menu a:not(.cta){ display:none; } }
+
+  .hero { padding:40px 0 24px; }
+  .eyebrow { display:inline-block; background:var(--navy); color:#fff; font-weight:700; font-size:12px; padding:4px 10px; border-radius:999px; letter-spacing:.5px; }
+  .today { display:grid; grid-template-columns: 1.1fr .9fr; gap:32px; align-items:start; margin-top:14px; }
+  @media (max-width:860px){ .today { grid-template-columns:1fr; } }
+  .today figure { margin:0; background:#fff; border:3px solid var(--navy); border-radius:14px; overflow:hidden; box-shadow:8px 8px 0 var(--navy); cursor:zoom-in; }
+  .today figure img { width:100%; display:block; }
+  .today h1 { font-size:36px; line-height:1.25; margin:6px 0 10px; color:var(--navy); font-weight:900; }
+  .meta { color:var(--muted); font-size:14px; }
+  .tags span { display:inline-block; font-size:12px; font-weight:700; color:var(--red); background:#fde8e8; padding:3px 9px; border-radius:999px; margin:0 6px 6px 0; }
+  .summary { background:#fff; border-left:5px solid var(--red); padding:14px 16px; border-radius:6px; margin:14px 0; }
+  .comment { font-weight:700; font-size:17px; }
+  .btns { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+  .btn { display:inline-flex; align-items:center; gap:6px; border:2px solid var(--navy); background:#fff; color:var(--navy); font-weight:700; font-size:14px; padding:10px 16px; border-radius:10px; text-decoration:none; cursor:pointer; font-family:inherit; }
+  .btn.primary { background:var(--navy); color:#fff; }
+  .btn.red { background:var(--red); border-color:var(--red); color:#fff; }
+  .disclaimer { font-size:12px; color:var(--muted); margin-top:12px; }
+
+  section { padding:48px 0; }
+  section h2 { font-size:26px; color:var(--navy); margin:0 0 6px; font-weight:900; }
+  section .sub { color:var(--muted); margin:0 0 22px; }
+  .alt { background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+
+  .ad-slot { margin:8px auto; max-width:1080px; padding:0 20px; }
+  .ad-slot .box { border:1px dashed #cbbf9f; border-radius:10px; text-align:center; color:#a39672; font-size:12px; padding:18px; }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:18px; }
+  .card { background:#fff; border:2px solid var(--navy); border-radius:12px; overflow:hidden; cursor:pointer; transition:transform .15s; }
+  .card:hover { transform:translateY(-3px); }
+  .card img { width:100%; aspect-ratio:1/1; object-fit:cover; display:block; }
+  .card .c { padding:10px 12px; }
+  .card .no { font-size:12px; font-weight:900; color:var(--red); }
+  .card .t { font-weight:700; }
+  .search { width:100%; max-width:360px; padding:10px 14px; border:2px solid var(--navy); border-radius:10px; font-family:inherit; font-size:14px; margin-bottom:18px; }
+
+  .books { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .book { display:flex; gap:14px; background:var(--cream); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .book .ico { flex:0 0 54px; height:72px; border-radius:4px; background:linear-gradient(135deg,var(--navy),#2c4a8a); color:var(--gold); display:flex; align-items:center; justify-content:center; font-size:26px; }
+  .book h3 { margin:0; font-size:16px; }
+  .book .a { font-size:13px; color:var(--muted); }
+  .book p { margin:6px 0 10px; font-size:14px; }
+  .book a.buy { font-size:13px; font-weight:700; color:#fff; background:var(--red); padding:6px 12px; border-radius:8px; text-decoration:none; }
+  .notice { font-size:12px; color:var(--muted); margin-top:16px; }
+
+  .plans { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+  .plan { background:#fff; border:2px solid var(--navy); border-radius:14px; padding:22px; position:relative; }
+  .plan.best { box-shadow:6px 6px 0 var(--red); border-color:var(--red); }
+  .plan .badge { position:absolute; top:-12px; right:16px; background:var(--red); color:#fff; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; }
+  .plan h3 { margin:0 0 4px; color:var(--navy); }
+  .plan .price { font-size:22px; font-weight:900; margin:6px 0 10px; }
+  .plan ul { margin:0; padding-left:18px; font-size:14px; }
+
+  .channels { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; }
+  .ch { display:flex; align-items:center; gap:16px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px; text-decoration:none; }
+  .ch img { width:72px; height:72px; border-radius:50%; }
+  .ch b { color:var(--navy); font-size:17px; }
+  .ch span { display:block; font-size:14px; color:var(--muted); }
+
+  footer { background:var(--navy); color:#cfd6e6; padding:32px 0; font-size:13px; }
+  footer b { color:#fff; }
+
+  .lightbox { position:fixed; inset:0; background:rgba(0,0,0,.85); display:none; align-items:center; justify-content:center; z-index:50; padding:20px; }
+  .lightbox.on { display:flex; }
+  .lightbox img { max-width:min(92vw,900px); max-height:90vh; border-radius:10px; }
+  .toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:var(--navy); color:#fff; padding:10px 18px; border-radius:999px; font-size:14px; opacity:0; transition:opacity .2s; z-index:60; }
+  .toast.on { opacity:1; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt="개미만평 로고"><span>개미만평<small>AI 경제 시사만화</small></span></a>
+    <nav class="menu">
+      <a href="#today">오늘의 만평</a>
+      <a href="#archive">지난 만평</a>
+      <a href="#books">개미 서재</a>
+      <a href="#sponsor">광고·협찬</a>
+      <a class="cta" id="followTop" href="#" target="_blank" rel="noopener">팔로우</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero" id="today">
+    <span class="eyebrow">TODAY'S CARTOON</span>
+    <div class="today">
+      <figure id="todayFig"><img id="todayImg" alt="오늘의 만평"></figure>
+      <div>
+        <div class="meta" id="todayMeta"></div>
+        <h1 id="todayTitle"></h1>
+        <div class="tags" id="todayTags"></div>
+        <div class="summary" id="todaySummary"></div>
+        <div class="comment" id="todayComment"></div>
+        <div class="btns">
+          <button class="btn primary" id="shareBtn">📤 공유하기</button>
+          <button class="btn" id="copyBtn">🔗 링크 복사</button>
+          <a class="btn red" id="followBtn" href="#" target="_blank" rel="noopener">📷 인스타 팔로우</a>
+        </div>
+        <div class="disclaimer">※ 본 만평은 뉴스를 바탕으로 한 풍자이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ad-slot" id="ad1"></div>
+
+  <section class="alt" id="archive">
+    <div class="wrap">
+      <h2>🗂 지난 만평</h2>
+      <p class="sub">하루 한 컷, 쌓이면 한 해의 경제사가 됩니다.</p>
+      <input class="search" id="q" placeholder="키워드로 찾기 (예: 코스피, 환율, 금리)">
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="wrap">
+      <h2>📚 개미 서재</h2>
+      <p class="sub">롤러코스터 장세에서 멘탈을 지켜줄 경제·투자 필독서</p>
+      <div class="books" id="bookList"></div>
+      <p class="notice" id="coupangNotice"></p>
+    </div>
+  </section>
+
+  <div class="ad-slot" id="ad2"></div>
+
+  <section class="alt" id="sponsor">
+    <div class="wrap">
+      <h2>🤝 광고 · 협찬 문의</h2>
+      <p class="sub">경제·재테크에 관심 많은 개미 투자자와 직장인에게 브랜드를 위트 있게 알려드립니다.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3>피드 소개</h3>
+          <div class="price">문의</div>
+          <ul><li>인스타 피드 게시물 1회</li><li>캡션 내 브랜드 소개 + 링크</li><li>사이트 배너 1주</li></ul>
+        </div>
+        <div class="plan best">
+          <span class="badge">추천</span>
+          <h3>브랜디드 만평</h3>
+          <div class="price">문의</div>
+          <ul><li>브랜드 맞춤 만평 1컷 제작</li><li>인스타 + 사이트 동시 게재</li><li>‘유료 광고 포함’ 표기 준수</li></ul>
+        </div>
+        <div class="plan">
+          <h3>정기 스폰서</h3>
+          <div class="price">문의</div>
+          <ul><li>월 4회 만평 하단 스폰서 표기</li><li>사이트 상단 배너 고정</li><li>성과 리포트 제공</li></ul>
+        </div>
+      </div>
+      <div class="btns" style="margin-top:22px">
+        <a class="btn red" id="dmBtn" href="#" target="_blank" rel="noopener">✉️ 인스타 DM으로 문의하기</a>
+        <a class="btn" id="donateBtn" href="#" target="_blank" rel="noopener" style="display:none">☕ 커피 한 잔 후원</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="wrap">
+      <h2>📷 채널 둘러보기</h2>
+      <p class="sub">매일 아침, 인스타그램에서 가장 먼저 만나보세요.</p>
+      <div class="channels">
+        <a class="ch" id="ch1" href="#" target="_blank" rel="noopener"><img src="img/logo.jpg" alt=""><div><b>@gaemi_manpyeong</b><span>개미만평 · 매일 아침 경제 시사만평</span></div></a>
+        <a class="ch" id="ch2" href="#" target="_blank" rel="noopener"><img src="img/haru.jpg" alt=""><div><b>@haru_wiro</b><span>하루 한 줄 위로 · 지친 40·50대를 위한 문장</span></div></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>개미만평</b> · AI 경제 시사만화<br>
+    본 사이트의 만평은 공개된 뉴스를 바탕으로 AI 도구를 활용해 제작한 풍자 콘텐츠이며, 특정 종목의 매수·매도를 권유하지 않습니다.<br>
+    만평 이미지의 무단 전재·재배포를 금합니다. 공유 시 출처(@gaemi_manpyeong)를 남겨주세요.<br>
+    © <span id="yr"></span> 개미만평
+  </div>
+</footer>
+
+<div class="lightbox" id="lb"><img id="lbImg" alt=""></div>
+<div class="toast" id="toast"></div>
+
+<script src="posts.js"></script>
+<script>
+(function(){
+  const C = window.SITE_CONFIG || {}, P = (window.POSTS || []).slice().sort((a,b)=>b.no-a.no), B = window.BOOKS || [];
+  const $ = id => document.getElementById(id);
+  const ig = h => 'https://www.instagram.com/' + h + '/';
+  const toast = m => { const t=$('toast'); t.textContent=m; t.classList.add('on'); setTimeout(()=>t.classList.remove('on'),1800); };
+  const fmt = d => { const [y,m,dd]=d.split('-'); return y+'. '+Number(m)+'. '+Number(dd)+'.'; };
+
+  ['followTop','followBtn','ch1'].forEach(id => $(id).href = ig(C.instagram));
+  $('ch2').href = ig(C.sisterInstagram);
+  $('dmBtn').href = 'https://ig.me/m/' + C.instagram;
+  if (C.donateUrl) { $('donateBtn').href = C.donateUrl; $('donateBtn').style.display=''; }
+  $('yr').textContent = new Date().getFullYear();
+
+  // 특정 회차 바로가기 (#no-3)
+  const hashNo = Number((location.hash.match(/no-(\d+)/)||[])[1]);
+  function showToday(p){
+    if(!p) return;
+    $('todayImg').src = p.image; $('todayImg').alt = '개미만평 #' + p.no + ' ' + p.title;
+    $('todayMeta').textContent = '개미만평 #' + p.no + ' · ' + fmt(p.date);
+    $('todayTitle').textContent = p.title;
+    $('todayTags').innerHTML = (p.tags||[]).map(t=>'<span>#'+t+'</span>').join('');
+    $('todaySummary').textContent = p.summary;
+    $('todayComment').textContent = p.comment || '';
+    document.title = '개미만평 #' + p.no + ' ' + p.title + ' | AI 경제 시사만화';
+  }
+  showToday(P.find(p=>p.no===hashNo) || P[0]);
+
+  function renderGrid(list){
+    $('grid').innerHTML = list.map(p =>
+      '<div class="card" data-no="'+p.no+'"><img loading="lazy" src="'+p.image+'" alt="'+p.title+'">' +
+      '<div class="c"><div class="no">#'+p.no+' · '+fmt(p.date)+'</div><div class="t">'+p.title+'</div></div></div>').join('')
+      || '<p class="sub">검색 결과가 없습니다.</p>';
+  }
+  renderGrid(P);
+  $('q').addEventListener('input', e => {
+    const k = e.target.value.trim();
+    renderGrid(!k ? P : P.filter(p => (p.title+p.summary+(p.tags||[]).join(' ')).includes(k)));
+  });
+  $('grid').addEventListener('click', e => {
+    const c = e.target.closest('.card'); if(!c) return;
+    const p = P.find(x=>x.no==c.dataset.no); showToday(p);
+    history.replaceState(null,'','#no-'+p.no); $('today').scrollIntoView();
+  });
+
+  $('bookList').innerHTML = B.map(b =>
+    '<div class="book"><div class="ico">📘</div><div><h3>'+b.title+'</h3><div class="a">'+b.author+'</div><p>'+b.why+'</p>' +
+    '<a class="buy" href="'+b.link+'" target="_blank" rel="noopener sponsored">최저가 보기</a></div></div>').join('');
+  $('coupangNotice').textContent = C.coupangDisclosure || '';
+
+  // 애드센스: 설정 시에만 로드
+  ['ad1','ad2'].forEach(id => {
+    if (C.adsenseClient) {
+      $(id).innerHTML = '<ins class="adsbygoogle" style="display:block" data-ad-client="'+C.adsenseClient+'" data-ad-slot="'+C.adsenseSlot+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+    } else { $(id).style.display='none'; }
+  });
+  if (C.adsenseClient) {
+    const s=document.createElement('script'); s.async=true; s.crossOrigin='anonymous';
+    s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+C.adsenseClient; document.head.appendChild(s);
+    s.onload=()=>document.querySelectorAll('.adsbygoogle').forEach(()=>{ (window.adsbygoogle=window.adsbygoogle||[]).push({}); });
+  }
+
+  const url = () => location.href;
+  $('shareBtn').onclick = async () => {
+    if (navigator.share) { try { await navigator.share({ title: document.title, url: url() }); } catch(e){} }
+    else { await navigator.clipboard.writeText(url()); toast('링크를 복사했어요'); }
+  };
+  $('copyBtn').onclick = async () => { await navigator.clipboard.writeText(url()); toast('링크를 복사했어요'); };
+
+  $('todayFig').onclick = () => { $('lbImg').src = $('todayImg').src; $('lb').classList.add('on'); };
+  $('lb').onclick = () => $('lb').classList.remove('on');
+})();
+</script>
+</body>
+</html>

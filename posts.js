@@ -1,0 +1,38 @@
+// 개미만평 데이터 파일
+// 새 만평을 올릴 때는 아래 POSTS 배열 "맨 위"에 항목 하나만 추가하면 사이트가 자동으로 갱신됩니다.
+
+window.SITE_CONFIG = {
+  instagram: "gaemi_manpyeong",
+  sisterInstagram: "haru_wiro",
+
+  // [수익화 1] 구글 애드센스: 승인 후 'ca-pub-XXXXXXXXXXXXXXXX' 를 넣으면 광고 영역이 켜집니다.
+  adsenseClient: "",
+  adsenseSlot: "",
+
+  // [수익화 2] 쿠팡 파트너스: 승인 후 각 책의 link 를 파트너스 단축링크(https://link.coupang.com/...)로 바꿔주세요.
+  coupangDisclosure: "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+
+  // [수익화 3] 후원 링크(투네이션, 토스 익명송금 등). 비워두면 버튼이 숨겨집니다.
+  donateUrl: ""
+};
+
+window.POSTS = [
+  {
+    no: 1,
+    date: "2026-12-05",
+    title: "코스피 롤러코스터",
+    image: "img/001.jpg",
+    tags: ["코스피", "사이드카", "AI거품"],
+    summary: "12월 4일, 장 초반 5,600선을 넘봤던 코스피가 오픈AI 매출 둔화 소식에 하루 만에 5.01% 급락해 5,241.55로 마감했습니다. 코스피·코스닥 양 시장에 매도 사이드카까지 발동됐습니다.",
+    comment: "어제는 축제, 오늘은 비명. 꼭대기에서 터진 건 풍선껌일까요, AI 거품일까요?"
+  }
+];
+
+window.BOOKS = [
+  { title: "돈의 속성", author: "김승호", why: "돈을 대하는 태도부터 바꾸는 책. 개미의 기본기.", link: "https://www.coupang.com/np/search?q=%EB%8F%88%EC%9D%98+%EC%86%8D%EC%84%B1" },
+  { title: "투자에 대한 생각", author: "하워드 막스", why: "롤러코스터 장세에서 흔들리지 않는 법, 시장 사이클 읽기.", link: "https://www.coupang.com/np/search?q=%ED%88%AC%EC%9E%90%EC%97%90+%EB%8C%80%ED%95%9C+%EC%83%9D%EA%B0%81" },
+  { title: "전설로 떠나는 월가의 영웅", author: "피터 린치", why: "개인 투자자가 기관을 이길 수 있는 이유.", link: "https://www.coupang.com/np/search?q=%EC%A0%84%EC%84%A4%EB%A1%9C+%EB%96%A0%EB%82%98%EB%8A%94+%EC%9B%94%EA%B0%80%EC%9D%98+%EC%98%81%EC%9B%85" },
+  { title: "현명한 투자자", author: "벤저민 그레이엄", why: "‘미스터 마켓’에 휘둘리지 않는 가치투자의 고전.", link: "https://www.coupang.com/np/search?q=%ED%98%84%EB%AA%85%ED%95%9C+%ED%88%AC%EC%9E%90%EC%9E%90" },
+  { title: "부의 인문학", author: "브라운스톤", why: "경제 뉴스를 돈의 흐름으로 읽는 시야.", link: "https://www.coupang.com/np/search?q=%EB%B6%80%EC%9D%98+%EC%9D%B8%EB%AC%B8%ED%95%99" },
+  { title: "거인의 어깨", author: "홍진채", why: "대가들의 투자 철학을 한 권으로.", link: "https://www.coupang.com/np/search?q=%EA%B1%B0%EC%9D%B8%EC%9D%98+%EC%96%B4%EA%B9%A8" }
+];
