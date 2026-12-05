@@ -5,8 +5,9 @@ window.SITE_CONFIG = {
   instagram: "gaemi_manpyeong",
   sisterInstagram: "haru_wiro",
 
-  // [수익화 1] 구글 애드센스: 승인 후 'ca-pub-XXXXXXXXXXXXXXXX' 를 넣으면 광고 영역이 켜집니다.
-  adsenseClient: "",
+  // [수익화 1] 구글 애드센스 (계정 생성 완료, 사이트 심사 전). 자동광고 코드는 index.html <head>에 들어 있음.
+  // 승인 후 '디스플레이 광고 단위'를 만들어 adsenseSlot 에 슬롯 번호를 넣으면 본문 광고 영역 2곳이 켜집니다.
+  adsenseClient: "ca-pub-2969253842227508",
   adsenseSlot: "",
 
   // [수익화 2] 쿠팡 파트너스: 승인 후 각 책의 link 를 파트너스 단축링크(https://link.coupang.com/...)로 바꿔주세요.

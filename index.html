@@ -14,6 +14,7 @@
 <link rel="canonical" href="https://seahunter925-stack.github.io/gaemi-manpyeong/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/logo.jpg">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2969253842227508" crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -202,7 +203,7 @@
     <b>개미만평</b> · AI 경제 시사만화<br>
     본 사이트의 만평은 공개된 뉴스를 바탕으로 AI 도구를 활용해 제작한 풍자 콘텐츠이며, 특정 종목의 매수·매도를 권유하지 않습니다.<br>
     만평 이미지의 무단 전재·재배포를 금합니다. 공유 시 출처(@gaemi_manpyeong)를 남겨주세요.<br>
-    © <span id="yr"></span> 개미만평
+    © <span id="yr"></span> 개미만평 · <a href="privacy.html" style="color:#fff">개인정보처리방침</a>
   </div>
 </footer>
 
@@ -262,14 +263,12 @@
 
   // 애드센스: 설정 시에만 로드
   ['ad1','ad2'].forEach(id => {
-    if (C.adsenseClient) {
+    if (C.adsenseClient && C.adsenseSlot) {
       $(id).innerHTML = '<ins class="adsbygoogle" style="display:block" data-ad-client="'+C.adsenseClient+'" data-ad-slot="'+C.adsenseSlot+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';
     } else { $(id).style.display='none'; }
   });
-  if (C.adsenseClient) {
-    const s=document.createElement('script'); s.async=true; s.crossOrigin='anonymous';
-    s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+C.adsenseClient; document.head.appendChild(s);
-    s.onload=()=>document.querySelectorAll('.adsbygoogle').forEach(()=>{ (window.adsbygoogle=window.adsbygoogle||[]).push({}); });
+  if (C.adsenseClient && C.adsenseSlot) {
+    document.querySelectorAll('ins.adsbygoogle').forEach(()=>{ (window.adsbygoogle=window.adsbygoogle||[]).push({}); });
   }
 
   const url = () => location.href;
