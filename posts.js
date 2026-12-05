@@ -30,10 +30,10 @@ window.POSTS = [
 ];
 
 window.BOOKS = [
-  { title: "돈의 속성", author: "김승호", why: "돈을 대하는 태도부터 바꾸는 책. 개미의 기본기.", link: "https://www.coupang.com/np/search?q=%EB%8F%88%EC%9D%98+%EC%86%8D%EC%84%B1" },
-  { title: "투자에 대한 생각", author: "하워드 막스", why: "롤러코스터 장세에서 흔들리지 않는 법, 시장 사이클 읽기.", link: "https://www.coupang.com/np/search?q=%ED%88%AC%EC%9E%90%EC%97%90+%EB%8C%80%ED%95%9C+%EC%83%9D%EA%B0%81" },
-  { title: "전설로 떠나는 월가의 영웅", author: "피터 린치", why: "개인 투자자가 기관을 이길 수 있는 이유.", link: "https://www.coupang.com/np/search?q=%EC%A0%84%EC%84%A4%EB%A1%9C+%EB%96%A0%EB%82%98%EB%8A%94+%EC%9B%94%EA%B0%80%EC%9D%98+%EC%98%81%EC%9B%85" },
-  { title: "현명한 투자자", author: "벤저민 그레이엄", why: "‘미스터 마켓’에 휘둘리지 않는 가치투자의 고전.", link: "https://www.coupang.com/np/search?q=%ED%98%84%EB%AA%85%ED%95%9C+%ED%88%AC%EC%9E%90%EC%9E%90" },
-  { title: "부의 인문학", author: "브라운스톤", why: "경제 뉴스를 돈의 흐름으로 읽는 시야.", link: "https://www.coupang.com/np/search?q=%EB%B6%80%EC%9D%98+%EC%9D%B8%EB%AC%B8%ED%95%99" },
-  { title: "거인의 어깨", author: "홍진채", why: "대가들의 투자 철학을 한 권으로.", link: "https://www.coupang.com/np/search?q=%EA%B1%B0%EC%9D%B8%EC%9D%98+%EC%96%B4%EA%B9%A8" }
+  { title: "돈의 속성", cover: "img/books/money.jpg", author: "김승호", why: "돈을 대하는 태도부터 바꾸는 책. 개미의 기본기.", link: "https://www.coupang.com/np/search?q=%EB%8F%88%EC%9D%98+%EC%86%8D%EC%84%B1" },
+  { title: "투자에 대한 생각", cover: "img/books/marks.jpg", author: "하워드 막스", why: "롤러코스터 장세에서 흔들리지 않는 법, 시장 사이클 읽기.", link: "https://www.coupang.com/np/search?q=%ED%88%AC%EC%9E%90%EC%97%90+%EB%8C%80%ED%95%9C+%EC%83%9D%EA%B0%81" },
+  { title: "전설로 떠나는 월가의 영웅", cover: "img/books/lynch.jpg", author: "피터 린치", why: "개인 투자자가 기관을 이길 수 있는 이유.", link: "https://www.coupang.com/np/search?q=%EC%A0%84%EC%84%A4%EB%A1%9C+%EB%96%A0%EB%82%98%EB%8A%94+%EC%9B%94%EA%B0%80%EC%9D%98+%EC%98%81%EC%9B%85" },
+  { title: "현명한 투자자", cover: "img/books/graham.jpg", author: "벤저민 그레이엄", why: "‘미스터 마켓’에 휘둘리지 않는 가치투자의 고전.", link: "https://www.coupang.com/np/search?q=%ED%98%84%EB%AA%85%ED%95%9C+%ED%88%AC%EC%9E%90%EC%9E%90" },
+  { title: "부의 인문학", cover: "img/books/brownstone.jpg", author: "브라운스톤", why: "경제 뉴스를 돈의 흐름으로 읽는 시야.", link: "https://www.coupang.com/np/search?q=%EB%B6%80%EC%9D%98+%EC%9D%B8%EB%AC%B8%ED%95%99" },
+  { title: "거인의 어깨", cover: "img/books/giant.jpg", author: "홍진채", why: "대가들의 투자 철학을 한 권으로.", link: "https://www.coupang.com/np/search?q=%EA%B1%B0%EC%9D%B8%EC%9D%98+%EC%96%B4%EA%B9%A8" }
 ];

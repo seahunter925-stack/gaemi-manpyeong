@@ -69,6 +69,7 @@
 
   .books { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
   .book { display:flex; gap:14px; background:var(--cream); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .book .cover { flex:0 0 78px; width:78px; height:112px; object-fit:cover; border-radius:4px; box-shadow:3px 3px 0 rgba(20,33,61,.25); border:1px solid #ddd; background:#fff; }
   .book .ico { flex:0 0 54px; height:72px; border-radius:4px; background:linear-gradient(135deg,var(--navy),#2c4a8a); color:var(--gold); display:flex; align-items:center; justify-content:center; font-size:26px; }
   .book h3 { margin:0; font-size:16px; }
   .book .a { font-size:13px; color:var(--muted); }
@@ -257,7 +258,7 @@
   });
 
   $('bookList').innerHTML = B.map(b =>
-    '<div class="book"><div class="ico">📘</div><div><h3>'+b.title+'</h3><div class="a">'+b.author+'</div><p>'+b.why+'</p>' +
+    '<div class="book">' + (b.cover ? '<a href="'+b.link+'" target="_blank" rel="noopener sponsored"><img class="cover" loading="lazy" src="'+b.cover+'" alt="'+b.title+' 표지"></a>' : '<div class="ico">📘</div>') + '<div><h3>'+b.title+'</h3><div class="a">'+b.author+'</div><p>'+b.why+'</p>' +
     '<a class="buy" href="'+b.link+'" target="_blank" rel="noopener sponsored">최저가 보기</a></div></div>').join('');
   $('coupangNotice').textContent = C.coupangDisclosure || '';
 
