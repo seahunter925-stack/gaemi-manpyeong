@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seahunter925-stack.github.io/gaemi-manpyeong/sitemap.xml
